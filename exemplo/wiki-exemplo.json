@@ -1,0 +1,102 @@
+{
+ "referencia": "2026-12-16",
+ "paginas": [
+  {
+   "titulo": "Página inicial",
+   "categoria": "Guia",
+   "conteudo": "Bem-vindo à wiki da comunidade. Comece por [[Como contribuir]], veja o [[Calendário de encontros]] e conheça a [[História do bairro]].",
+   "revisoes": [
+    {
+     "autor": "Marina",
+     "data": "2026-12-10",
+     "resumo": "novo calendário"
+    },
+    {
+     "autor": "Rui",
+     "data": "2026-11-02",
+     "resumo": "links iniciais"
+    }
+   ]
+  },
+  {
+   "titulo": "Como contribuir",
+   "categoria": "Guia",
+   "conteudo": "Edite com calma, cite fontes e linke para [[Página inicial]]. Dúvidas: fale com a [[Equipe de revisão]].",
+   "revisoes": [
+    {
+     "autor": "Marina",
+     "data": "2026-12-01",
+     "resumo": "passo a passo"
+    },
+    {
+     "autor": "Lia",
+     "data": "2026-10-18",
+     "resumo": "exemplos"
+    },
+    {
+     "autor": "Marina",
+     "data": "2026-09-30",
+     "resumo": "criação"
+    }
+   ]
+  },
+  {
+   "titulo": "Calendário de encontros",
+   "categoria": "Comunidade",
+   "conteudo": "Encontros toda primeira terça. Ata em [[Ata de novembro]] e pauta em [[Página inicial]].",
+   "revisoes": [
+    {
+     "autor": "Rui",
+     "data": "2026-12-05",
+     "resumo": "dezembro"
+    },
+    {
+     "autor": "Rui",
+     "data": "2026-11-04",
+     "resumo": "novembro"
+    }
+   ]
+  },
+  {
+   "titulo": "História do bairro",
+   "categoria": "Memória",
+   "conteudo": "Da padaria de 1962 ao cinema fechado. Veja [[Fotos antigas]] e volte à [[Página inicial]].",
+   "revisoes": [
+    {
+     "autor": "Lia",
+     "data": "2026-08-20",
+     "resumo": "linha do tempo"
+    },
+    {
+     "autor": "Lia",
+     "data": "2026-07-11",
+     "resumo": "criação"
+    }
+   ]
+  },
+  {
+   "titulo": "Ata de novembro",
+   "categoria": "Comunidade",
+   "conteudo": "Decidimos o mutirão de limpeza. Próxima pauta no [[Calendário de encontros]].",
+   "revisoes": [
+    {
+     "autor": "Marina",
+     "data": "2026-11-06",
+     "resumo": "ata completa"
+    }
+   ]
+  },
+  {
+   "titulo": "Receitas da festa junina",
+   "categoria": "Memória",
+   "conteudo": "Bolo de milho, canjica e o quentão sem álcool. Tradição desde 1998.",
+   "revisoes": [
+    {
+     "autor": "Rui",
+     "data": "2026-06-15",
+     "resumo": "receitas do ano"
+    }
+   ]
+  }
+ ]
+}
