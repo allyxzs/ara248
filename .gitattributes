@@ -1,0 +1,9 @@
+*.ts linguist-language=TypeScript linguist-detectable=true
+bin/ara248 linguist-language=TypeScript
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.md text
+*.json text
+*.gif binary
+*.png binary
+Makefile text eol=lf
