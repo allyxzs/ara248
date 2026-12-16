@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara248
+          ./bin/ara248 --version
+          node --test tests/*.test.ts
+      - name: Demo, exemplo e gráfico byte a byte
+        run: |
+          ./bin/ara248 demo
+          ./bin/ara248 analisar exemplo/wiki-exemplo.json
+          ./bin/ara248 grafico /tmp/grafico-248.svg
+          diff assets/grafico.svg /tmp/grafico-248.svg
